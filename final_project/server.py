@@ -14,6 +14,10 @@ def detect_emotion():
     text_to_analyze = request.args.get("textToAnalyze")
     response = emotion_detector(text_to_analyze)
 
+    # A blank entry gives None for every value, including dominant_emotion
+    if response["dominant_emotion"] is None:
+        return "Invalid text! Please try again!"
+
     return (
         "For the given statement, the system response is "
         f"'anger': {response['anger']}, "
