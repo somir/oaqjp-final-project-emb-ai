@@ -1,0 +1,9 @@
+inal-project-emb-ai/final_project$ python3 test_emotion_detection.py 2>&1 | tee ../5b_unit_testing_result.txt
+
+.....
+
+----------------------------------------------------------------------
+
+Ran 5 tests in 0.596s
+
+OK
